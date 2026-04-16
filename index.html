@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bíblia Sagrada Retrô</title>
+    <style>
+        /* Estilo Inspirado em Sistemas 8-bit / Win95 */
+        :root {
+            --bg-color: #008080; /* Verde clássico Win95 */
+            --window-bg: #c0c0c0;
+            --border-light: #ffffff;
+            --border-dark: #808080;
+            --text-color: #000000;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Container do Celular */
+        .window {
+            width: 90%;
+            max-width: 360px;
+            background-color: var(--window-bg);
+            border: 3px solid;
+            border-color: var(--border-light) var(--border-dark) var(--border-dark) var(--border-light);
+            display: flex;
+            flex-direction: column;
+            height: 85vh;
+            box-shadow: 5px 5px 0px rgba(0,0,0,0.5);
+        }
+
+        /* Barra de Título */
+        .title-bar {
+            background: linear-gradient(90deg, #000080, #1084d0);
+            color: white;
+            padding: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .close-btn {
+            background: var(--window-bg);
+            border: 2px solid;
+            border-color: var(--border-light) var(--border-dark) var(--border-dark) var(--border-light);
+            width: 18px;
+            height: 18px;
+            text-align: center;
+            line-height: 14px;
+            font-size: 12px;
+            cursor: pointer;
+            color: black;
+        }
+
+        /* Área de Conteúdo */
+        .content {
+            padding: 10px;
+            overflow-y: auto;
+            flex-grow: 1;
+            background-color: white;
+            margin: 10px;
+            border: 2px inset var(--border-dark);
+        }
+
+        h1 { font-size: 1.2rem; text-align: center; border-bottom: 2px solid black; }
+
+        .book-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .book-item {
+            padding: 8px;
+            border: 1px dashed #808080;
+            margin-bottom: 5px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .book-item:hover {
+            background-color: #000080;
+            color: white;
+        }
+
+        /* Barra de Menu Inferior */
+        .taskbar {
+            height: 40px;
+            background: var(--window-bg);
+            border-top: 2px solid var(--border-light);
+            display: flex;
+            align-items: center;
+            padding: 0 5px;
+        }
+
+        .start-button {
+            font-weight: bold;
+            border: 2px solid;
+            border-color: var(--border-light) var(--border-dark) var(--border-dark) var(--border-light);
+            padding: 2px 10px;
+            background: var(--window-bg);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="window">
+        <div class="title-bar">
+            <span>📖 BIBLIA_V1.0.EXE</span>
+            <div class="close-btn">X</div>
+        </div>
+
+        <div class="content">
+            <h1>REPOSITÓRIO SAGRADO</h1>
+            <p>Selecione um Testamento:</p>
+            
+            <ul class="book-list">
+                <li class="book-item"> [ ] ANTIGO TESTAMENTO </li>
+                <li class="book-item"> [ ] NOVO TESTAMENTO </li>
+                <li class="book-item"> [ ] SALMOS FAVORITOS </li>
+                <li class="book-item"> [ ] BUSCAR VERSÍCULO </li>
+            </ul>
+
+            <hr>
+            <p style="font-size: 0.8rem; color: #555;">Sistema: HolyOS v1995<br>Memória: 640KB RAM</p>
+        </div>
+
+        <div class="taskbar">
+            <button class="start-button">
+                <span style="font-size: 18px;">💾</span> Iniciar
+            </button>
+        </div>
+    </div>
+
+</body>
+</html>
